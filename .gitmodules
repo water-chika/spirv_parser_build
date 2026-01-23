@@ -13,3 +13,6 @@
 [submodule "hip_dummy"]
 	path = hip_dummy
 	url = https://github.com/water-chika/hip_dummy
+[submodule "constexpr_map"]
+	path = constexpr_map
+	url = https://github.com/water-chika/constexpr_map
