@@ -3,7 +3,7 @@
 	url = https://github.com/water-chika/cpp_helper
 [submodule "SPIRV-Parser"]
 	path = SPIRV-Parser
-	url = https://github.com/water-chika/SPIRV-Parser
+	url = https://github.com/water-chika/spirv_parser
 [submodule "SPIRV-Headers"]
 	path = SPIRV-Headers
 	url = https://github.com/KhronosGroup/SPIRV-Headers
