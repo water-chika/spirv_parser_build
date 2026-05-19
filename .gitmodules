@@ -7,12 +7,12 @@
 [submodule "SPIRV-Headers"]
 	path = SPIRV-Headers
 	url = https://github.com/KhronosGroup/SPIRV-Headers
-[submodule "win32_helper"]
-	path = win32_helper
-	url = https://github.com/water-chika/win32_helper
 [submodule "hip_dummy"]
 	path = hip_dummy
 	url = https://github.com/water-chika/hip_dummy
 [submodule "constexpr_map"]
 	path = constexpr_map
 	url = https://github.com/water-chika/constexpr_map
+[submodule "map_file"]
+	path = map_file
+	url = https://github.com/water-chika/map_file
